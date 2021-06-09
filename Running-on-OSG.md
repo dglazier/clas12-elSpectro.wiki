@@ -19,5 +19,9 @@ Then you must set the submission options
 * Background Merging --> For realistic simulations you need to add random background. The submitter is currently responsible for generating the correct proportion for each current in their run period.
 * Submit .... good luck
 
- e + p -> e' + p' + &pi;<sup>+</sup> + &pi;<sup>-</sup>
+ ### e + p -> e' + p' + &pi;<sup>+</sup> + &pi;<sup>-</sup>
+Use script MesonEx_p2pi_Flat_s_give_t_M2pi.C
+For --misc string  can set tslope '$tslope=4'
+* *   also can add a flat component to production CM angle '$tslope=4 $flat=1' flat =1 means 1:1 t-channel to s-channel (flat) production 
 
+* *  can also  add  a 
