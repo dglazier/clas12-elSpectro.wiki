@@ -60,12 +60,23 @@ For --misc string  can set tslope '$tslope=4'
 
  ### e + p -> e' + &Delta;<sup>0</sup>(p&pi;<sup>-</sup>) + &pi;<sup>+</sup> + &eta;(2&gamma;)
 
-For Generator options, use script MesonEx_p2pi_Flat_s_give_t_M2pi.C
+For Generator options, use script MesonEx_DeltaEtaPi_Flat_s_give_t_MEtaPi.C
 
 For --misc string  can set tslope '$tslope=4'
 *    also can add a flat component to production CM angle 
 * * --misc '$tslope=4 $flat=1'     flat =1 means 1:1 t-channel to s-channel (flat) production 
 
-*   can also  add  a M(2&pi;) mass depedence via ROOT a TFormula 
-* * --misc '$tslope=4 $flat=1 $M2pi=0.9\*TMath::BreitWigner(x,0.78,0.149)'      for rho like mass dependence. Note the default mass distribution is '0.9\*TMath::BreitWigner(x,0.78,0.149) + 0.1\*TMath::BreitWigner(x,1.27,0.187)+0.1'   and if you want flat phase space you must request a constant mass distribution  
-* *  --misc  '$tslope=4 $flat=1 $M2pi=1'
+*   can also  add  a M($eta;&pi;) mass depedence via ROOT a TFormula 
+* * --misc '$tslope=4 $flat=1 $MEtaPi=0.9*TMath::BreitWigner(x,0.78,0.149)'      for rho like mass dependence (not real physics !). Note the default mass distribution is  flat phase space $MEtaPi=1 .
+
+ ### e + p -> e' + $Xi;($Lambda;&pi;<sup>-</sup>) + 2K<sup>+</sup>
+
+For Generator options, use script VeryStrange_KKXi_Flat_s_give_t_MXi.C
+
+For --misc string  can set tslope '$tslope=4' for gamma* - 2K system
+*    also can add a flat component to production CM angle 
+* * --misc '$tslope=4 $flat=1'     flat =1 means 1:1 t-channel to s-channel (flat) production 
+
+*   can also  add  a M($Xi;) mass depedence via ROOT a TFormula 
+* * --misc '$tslope=4 $flat=1 $MXi=TMath::BreitWigner(x,1.322,0.001)'      for &Xi;(1320) like mass dependence. Note the default mass distribution is 'TMath::BreitWigner(x,1.322,0.001)+0.5*TMath::BreitWigner(x,1.530,0.01)'   If you want flat phase space you must request a constant mass distribution  
+* *  --misc  '$tslope=4 $flat=1 $MXi=1'
