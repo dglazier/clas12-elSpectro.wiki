@@ -21,7 +21,7 @@ Then you must set the submission options
 
  ### e + p -> e' + p' + &pi;<sup>+</sup> + &pi;<sup>-</sup>
 
-Use script MesonEx_p2pi_Flat_s_give_t_M2pi.C
+For Generator options, use script MesonEx_p2pi_Flat_s_give_t_M2pi.C
 
 For --misc string  can set tslope '$tslope=4'
 *    also can add a flat component to production CM angle 
