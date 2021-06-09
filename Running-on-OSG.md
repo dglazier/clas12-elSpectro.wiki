@@ -1,0 +1,1 @@
+e + p -> e' + p' + $\pi$<sub>+</sub> + $\pi$<sub>-</sub>
