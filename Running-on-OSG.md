@@ -19,6 +19,17 @@ Then you must set the submission options
 * Background Merging --> For realistic simulations you need to add random background. The submitter is currently responsible for generating the correct proportion for each current in their run period.
 * Submit .... good luck
 
+ ### e + p -> Baryon + Meson
+
+This method allows to specify generic phase space final states
+For Generator options, use script CLAS12_Simple_Flat_s.C
+
+* For --misc string  can set produced states and decay products (if exist) for the produced meson and baryon
+* * --misc '$baryon=2212: $meson=221:111,211,-211'  i.e. proton + &eta;(&pi;<sup>0</sup> &pi;<sup>+</sup> &pi;<sup>-</sup>)
+* * --misc '$baryon=3122:2212,-211 $meson=321' i.e. &Lambda;(p&pi;<sup>-</sup>) +  K<sup>+</sup>
+
+
+
  ### e + p -> e' + p' + &pi;<sup>+</sup> + &pi;<sup>-</sup>
 
 For Generator options, use script MesonEx_p2pi_Flat_s_give_t_M2pi.C
@@ -69,7 +80,7 @@ For --misc string  can set tslope '$tslope=4'
 *   can also  add  a M($eta;&pi;) mass depedence via ROOT a TFormula 
 * * --misc '$tslope=4 $flat=1 $MEtaPi=0.9*TMath::BreitWigner(x,0.78,0.149)'      for rho like mass dependence (not real physics !). Note the default mass distribution is  flat phase space $MEtaPi=1 .
 
- ### e + p -> e' + $Xi;($Lambda;&pi;<sup>-</sup>) + 2K<sup>+</sup>
+ ### e + p -> e' + &Xi;(&Lambda;&pi;<sup>-</sup>) + 2K<sup>+</sup>
 
 For Generator options, use script VeryStrange_KKXi_Flat_s_give_t_MXi.C
 
@@ -77,6 +88,6 @@ For --misc string  can set tslope '$tslope=4' for gamma* - 2K system
 *    also can add a flat component to production CM angle 
 * * --misc '$tslope=4 $flat=1'     flat =1 means 1:1 t-channel to s-channel (flat) production 
 
-*   can also  add  a M($Xi;) mass depedence via ROOT a TFormula 
+*   can also  add  a M(&Xi;) mass depedence via ROOT a TFormula 
 * * --misc '$tslope=4 $flat=1 $MXi=TMath::BreitWigner(x,1.322,0.001)'      for &Xi;(1320) like mass dependence. Note the default mass distribution is 'TMath::BreitWigner(x,1.322,0.001)+0.5*TMath::BreitWigner(x,1.530,0.01)'   If you want flat phase space you must request a constant mass distribution  
 * *  --misc  '$tslope=4 $flat=1 $MXi=1'
