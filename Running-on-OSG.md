@@ -7,9 +7,17 @@ Then you must set the submission options
 * Generator Options --> 
 * * Here you must give the specific script you wish to run (See below for standard scripts) e.g. MesonEx_p2pi_Flat_s_give_t_M2pi.C
 * * --ebeam ENERGY  e.g. --ebeam 10.6
-* * --ft  i.e. restricts scattered electron to within ft acceptance 2<&theta;<5 and 0.4< E<sub>e<\sub>' <6 GeV
+* * --ft  i.e. restricts scattered electron to within ft acceptance 2<&theta;<5 and 0.4< E<sub>e</sub>' <6 GeV
 * * --min_e_th e.g. --min_e_th 8 i.e. set minimum angle for scattered electron to 8 degrees
 * *  --tarPos e.g. --tarPos -3 i.e. set centre target vertex position to -3 cm , note this is default so will be set to -3 if argument ommited
 * * --tarLength e.g. --tarLength 10. i.e. set target cell length to 10cm, note 5cm is default so will be set to 5cm if this argument is ommited.
+* * --misc e.g. --misc '$tslope=4 $flat=1'  i.e. Some string options specific to each script. See below for details
+* * So for RG-A fall 2018, to get 2pi events in the FT I would use : --ft --ebeam 10.4 MesonEx_p2pi_Flat_s_give_t_M2pi.C
+* Number of Events / Job --> number of events in each output file, typically 10000
+* Number of Jobs --> however many you like, but remember to test with 1 or two jobs to start with
+* Total Number of Events --> calculated for you if you supply previous two 
+* Background Merging --> For realistic simulations you need to add random background. The submitter is currently responsible for generating the correct proportion for each current in their run period.
+* Submit .... good luck
 
-** e + p -> e' + p' + &pi;<sup>+</sup> + &pi;<sup>-</sup>**
+ e + p -> e' + p' + &pi;<sup>+</sup> + &pi;<sup>-</sup>
+
