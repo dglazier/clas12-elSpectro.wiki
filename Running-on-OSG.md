@@ -1,1 +1,1 @@
-[[ TwoPi | e + p -> e' + p' + &pi;<sup>+</sup> + &pi;<sup>-</sup> ]]
+** e + p -> e' + p' + &pi;<sup>+</sup> + &pi;<sup>-</sup>**
