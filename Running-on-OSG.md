@@ -91,3 +91,14 @@ For --misc string  can set tslope '$tslope=4' for gamma* - 2K system
 *   can also  add  a M(&Xi;) mass depedence via ROOT a TFormula 
 * * --misc '$tslope=4 $flat=1 $MXi=TMath::BreitWigner(x,1.322,0.001)'      for &Xi;(1320) like mass dependence. Note the default mass distribution is 'TMath::BreitWigner(x,1.322,0.001)+0.5*TMath::BreitWigner(x,1.530,0.01)'   If you want flat phase space you must request a constant mass distribution  
 * *  --misc  '$tslope=4 $flat=1 $MXi=1'
+
+ ### e + d -> e' + p(n) + J/&psi;(e<sup>+</sup> + e<sup>-</sup>)or(&mu;<sup>+</sup> + $mu;<sup>-</sup>)
+
+For Generator options, use script CLAS12_eD_NJpsi_t_s.C
+For --misc string  options are 
+* $nucleon => select quasifree proton or neutron target (neutron by default)
+* $muons => decay to muons not electrons (if ommitted will decay to electrons)
+* $tslope => give t distribution slope
+* $flat => give relative amount of flat production angle compared to t distribution
+
+e.g. --misc '$nucleon=2112  $tslope=4 $flat=1 $muons'    for production on neutron decaying to muons.
