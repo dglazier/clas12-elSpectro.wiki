@@ -28,5 +28,5 @@ For --misc string  can set tslope '$tslope=4'
 * * --misc '$tslope=4 $flat=1'     flat =1 means 1:1 t-channel to s-channel (flat) production 
 
 *   can also  add  a M(2&pi;) mass depedence via ROOT a TFormula 
-* * --misc '$tslope=4 $flat=1 $M2pi=0.9*TMath::BreitWigner(x,0.78,0.149)'      for rho like mass dependence. Note the default mass distribution is '0.9*TMath::BreitWigner(x,0.78,0.149) + 0.1*TMath::BreitWigner(x,1.27,0.187)+0.1'   and if you want flat phase space you must request a constant mass distribution  
+* * --misc '$tslope=4 $flat=1 $M2pi=0.9\*TMath::BreitWigner(x,0.78,0.149)'      for rho like mass dependence. Note the default mass distribution is '0.9\*TMath::BreitWigner(x,0.78,0.149) + 0.1\*TMath::BreitWigner(x,1.27,0.187)+0.1'   and if you want flat phase space you must request a constant mass distribution  
 * *  --misc  '$tslope=4 $flat=1 $M2pi=1'
