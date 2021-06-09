@@ -30,3 +30,18 @@ For --misc string  can set tslope '$tslope=4'
 *   can also  add  a M(2&pi;) mass depedence via ROOT a TFormula 
 * * --misc '$tslope=4 $flat=1 $M2pi=0.9\*TMath::BreitWigner(x,0.78,0.149)'      for rho like mass dependence. Note the default mass distribution is '0.9\*TMath::BreitWigner(x,0.78,0.149) + 0.1\*TMath::BreitWigner(x,1.27,0.187)+0.1'   and if you want flat phase space you must request a constant mass distribution  
 * *  --misc  '$tslope=4 $flat=1 $M2pi=1'
+
+
+ ### e + p -> e' + n + 2&pi;<sup>+</sup> + &pi;<sup>-</sup>
+
+For Generator options, use script MesonEx_n3pi_Flat_s_give_t_M3pi.C
+
+For --misc string  can set tslope '$tslope=4'
+*    also can add a flat component to production CM angle 
+* * --misc '$tslope=4 $flat=1'     flat =1 means 1:1 t-channel to s-channel (flat) production 
+
+*   can also  add  a M(2&pi;) and M(3&pi;) mass depedence via ROOT a TFormula 
+* * --misc '$tslope=4 $flat=1 $M2pi=TMath::BreitWigner(x,0.78,0.149) $M3pi=TMath::BreitWigner(x,1.6,0.2)'      Note the default mass distributions are M2pi = TMath::BreitWigner(x,0.78,0.149) + 0.8*TMath::BreitWigner(x,1.27,0.187)+0.1  and M3pi = 8*TMath::BreitWigner(x,1.32,0.11)+2*TMath::BreitWigner(x,1.41,0.16)+ 3.5*TMath::BreitWigner(x,1.67,0.26)+1.25*TMath::BreitWigner(x,1.70, 0.25)+0.5*TMath::BreitWigner(x,1.90, 0.16)+2.0*TMath::BreitWigner(x,1.96,0.37)+6.0*TMath::BreitWigner(x,2.09,6.25)
+
+   and if you want flat phase space you must request a constant mass distribution  
+* *  --misc  '$tslope=4 $flat=1 $M2pi=1 $M3pi=1'
