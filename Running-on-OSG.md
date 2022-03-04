@@ -69,6 +69,31 @@ For --misc string  can set tslope '--tslope=4'
    and if you want flat phase space you must request a constant mass distribution  
 * *  --misc  '--tslope=4 --flat=1 --M2pi=1 --M3pi=1'
 
+ ### e + p -> e' + n + ( K<sup>+</sup> + K<sup>-</sup>) + &pi;<sup>-</sup>
+
+This allows Meson -> ( K<sup>+</sup> +K<sup>-</sup> ) type intermediate masses.
+
+For Generator options, use script MesonEx_nKKPi_Flat_s_give_t_MKKP.C
+
+For --misc string  can set 
+* --tslope => give t distribution slope for KKpi system
+* --flat => give relative amount of flat production angle compared to t distribution
+* --MKK=TMath::BreitWigner(x,1.0194550,0.00443) => alternative MKK disribution
+* --MKKPi=TMath::BreitWigner(x,1.5,0.3) => alternative MKKPi disribution
+
+For example,  --misc ' --tslope=2 --flat=0.1 --MKK=TMath::BreitWigner(x,1.0194550,0.00443) --MKKPi=TMath::BreitWigner(x,1.5,0.3)'
+
+ ### e + p -> e' + n + K<sup>+</sup> + ( K<sup>-</sup> + &pi;<sup>-</sup>)
+
+This allows K<sup>*</sup> -> ( K<sup>-</sup> + &pi;<sup>-</sup>) type intermediate masses.
+For Generator options, use script MesonEx_nKKPi_Flat_s_give_t_MKKP.C
+
+For --misc string  can set 
+* --tslope => give t distribution slope
+* --flat => give relative amount of flat production angle compared to t distribution
+* --MKK=TMath::BreitWigner(x,0.78,0.149) => alternative MKK disribution
+* --MKKPi=TMath::BreitWigner(x,1.5,0.3) => alternative MKKPi disribution
+
  ### e + p -> e' + &Delta;<sup>0</sup>(p&pi;<sup>-</sup>) + &pi;<sup>+</sup> + &eta;(2&gamma;)
 
 For Generator options, use script MesonEx_DeltaEtaPi_Flat_s_give_t_MEtaPi.C
