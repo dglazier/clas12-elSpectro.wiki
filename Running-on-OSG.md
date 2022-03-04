@@ -86,12 +86,12 @@ For example,  --misc ' --tslope=2 --flat=0.1 --MKK=TMath::BreitWigner(x,1.019455
  ### e + p -> e' + n + K<sup>+</sup> + ( K<sup>-</sup> + &pi;<sup>-</sup>)
 
 This allows K<sup>*</sup> -> ( K<sup>-</sup> + &pi;<sup>-</sup>) type intermediate masses.
-For Generator options, use script MesonEx_nKKPi_Flat_s_give_t_MKKP.C
+For Generator options, use script MesonEx_nKPiK_Flat_s_give_t_MKPiK
 
 For --misc string  can set 
 * --tslope => give t distribution slope
 * --flat => give relative amount of flat production angle compared to t distribution
-* --MKK=TMath::BreitWigner(x,0.78,0.149) => alternative MKK disribution
+* --MKmPi=TMath::BreitWigner(x,0.896,0.047) => alternative  K-pi+  mass disribution
 * --MKKPi=TMath::BreitWigner(x,1.5,0.3) => alternative MKKPi disribution
 
  ### e + p -> e' + &Delta;<sup>0</sup>(p&pi;<sup>-</sup>) + &pi;<sup>+</sup> + &eta;(2&gamma;)
