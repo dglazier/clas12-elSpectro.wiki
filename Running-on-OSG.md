@@ -64,7 +64,9 @@ For --misc string  can set tslope '--tslope=4'
 * * --misc '--tslope=4 --flat=1'     flat =1 means 1:1 t-channel to s-channel (flat) production 
 
 *   can also  add  a M(2&pi;) and M(3&pi;) mass depedence via ROOT a TFormula 
-* * --misc '--tslope=4 --flat=1 --M2pi=TMath::BreitWigner(x,0.78,0.149) --M3pi=TMath::BreitWigner(x,1.6,0.2)'      Note the default mass distributions are M2pi = TMath::BreitWigner(x,0.78,0.149) + 0.8*TMath::BreitWigner(x,1.27,0.187)+0.1  and M3pi = 8*TMath::BreitWigner(x,1.32,0.11)+2*TMath::BreitWigner(x,1.41,0.16)+ 3.5*TMath::BreitWigner(x,1.67,0.26)+1.25*TMath::BreitWigner(x,1.70, 0.25)+0.5*TMath::BreitWigner(x,1.90, 0.16)+2.0*TMath::BreitWigner(x,1.96,0.37)+6.0*TMath::BreitWigner(x,2.09,6.25)
+* * --misc '--tslope=4 --flat=1 --M2pi=TMath::BreitWigner(x,0.78,0.149) --M3pi=TMath::BreitWigner(x,1.6,0.2)'  
+* *    Note the default mass distributions are M2pi = TMath::BreitWigner(x,0.78,0.149) + 0.8*TMath::BreitWigner(x,1.27,0.187)+0.1  
+* *    and M3pi = 8*TMath::BreitWigner(x,1.32,0.11)+2*TMath::BreitWigner(x,1.41,0.16)+ 3.5*TMath::BreitWigner(x,1.67,0.26)+1.25*TMath::BreitWigner(x,1.70, 0.25)+0.5*TMath::BreitWigner(x,1.90, 0.16)+2.0*TMath::BreitWigner(x,1.96,0.37)+6.0*TMath::BreitWigner(x,2.09,6.25)
 
    and if you want flat phase space you must request a constant mass distribution  
 * *  --misc  '--tslope=4 --flat=1 --M2pi=1 --M3pi=1'
@@ -139,3 +141,14 @@ For --misc string  options are
 * --flat => give relative amount of flat production angle compared to t distribution
 
 e.g. --misc '--nucleon=2112  --tslope=4 --flat=1 --muons'    for production on neutron decaying to muons.
+
+### JPAC e + p -> e' + p + J/&psi;(e<sup>+</sup> + e<sup>-</sup>)or(&mu;<sup>+</sup> + &mu;<sup>-</sup>)
+
+In includes JPAC model for Pentaquark photoproduction
+
+For Generator options use  CLAS12_ep_pJpsi_t_s.C
+* --jpac => model selection, none by default, 0=> pomeron exchange , 1=> + 1P*, 2=> +2 P*, 3=>2019 3 Pentaquarks
+* --muons => decay to muons not electrons (if ommitted will decay to electrons)
+* --tslope => give t distribution slope(overwritten if jpac model used)
+* --flat => give relative amount of flat production angle compared to t distribution(overwritten if jpac model used)
+
