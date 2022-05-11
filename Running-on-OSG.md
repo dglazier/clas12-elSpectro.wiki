@@ -116,7 +116,8 @@ For --misc string  can set tslope "--tslope=4" for gamma* - 2K system
 * * --misc "--tslope=4 --flat=1"     flat =1 means 1:1 t-channel to s-channel (flat) production 
 
 *   can also  add  a M(&Xi;) mass depedence via ROOT a TFormula 
-* * --misc "--tslope=4 --flat=1 --MXi=TMath::BreitWigner(x,1.322,0.001)"      for &Xi;(1320) like mass dependence. Note the default mass distribution is "TMath::BreitWigner(x,1.322,0.001)+0.5*TMath::BreitWigner(x,1.530,0.01)"   If you want flat phase space you must request a constant mass distribution  
+* * --misc "--tslope=4 --flat=1 --MXi=TMath::BreitWigner(x,1.322,0.001)"      for &Xi;(1320) like mass dependence. Note the default mass distribution is "TMath::BreitWigner(x,1.322,0.001)+0.5*TMath::BreitWigner(x,1.530,0.01)"   If you want flat phase space you must request a constant mass distribution 
+* * Alternatively to give a fixed mass for Xi use double == , --MXi==1.763 for example 
 * *  --misc  "--tslope=4 --flat=1 --MXi=1"
 
  ### e + p -> e' + &Xi;(Y;K-;<sup>-</sup>) + 2K<sup>+</sup>
@@ -129,6 +130,7 @@ For --misc string  can set Hyperon Y species "--Hyperon=3122" for $Lambda (3212 
 * * --misc "--MXi=TMath::BreitWigner(x,1.950,0.060)"      for &Xi;(1320) like mass dependence.
 * * Note the default mass distribution is 'TMath::BreitWigner(x,1.823,0.024)'   If you want flat phase space you must request a constant mass distribution   --misc "--MXi=1"
 * * To get flat in distinct mass region you can try --MXi=TMath::Abs(x-1.823)<0.05
+* * Alternatively to give a fixed mass for Xi use double == , --MXi==1.763 for example 
 * *  e.g.  --misc "--MXi=TMath::BreitWigner(x,1.950,0.060) --Hyperon=3122"
 
  ### e + d -> e' + p(n) + J/&psi;(e<sup>+</sup> + e<sup>-</sup>)or(&mu;<sup>+</sup> + &mu;<sup>-</sup>)
